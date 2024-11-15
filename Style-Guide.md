@@ -4,6 +4,8 @@
 - non-global/exported types and declarations go below the global block
 
 
+***
+
 
 - method names starting with underscore are always protected, whether marked `@private`, `@protected`, `@internal`, any combination thereof, or unmarked.
 - param descriptions always align hyphens
