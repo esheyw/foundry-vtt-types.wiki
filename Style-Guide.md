@@ -12,6 +12,7 @@
 ***
 
 - Method names starting with underscore are *often* protected, but not always, based on several factors, see <https://discord.com/channels/732325252788387980/793933527065690184/1306872850942132335>
+- guidelines for using `void` in a return type union: <https://discord.com/channels/732325252788387980/793933527065690184/1307837213966598277>
 - JSDoc comments that are actual text get copied as-is, removing type data and adding hyphens as necessary
 - Param descriptions always align hyphens
 - Deprecations should be marked `@deprecated` and have an `@remarks "Foundry Deprecation Warning Text"`
